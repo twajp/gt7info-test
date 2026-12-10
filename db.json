@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T23:35:24.741512+00:00",
+  "timestamp": "2026-12-10T11:35:26.184941+00:00",
   "used": {
     "3654": {
       "maker_id": 110,
@@ -15,7 +15,7 @@
       "price_jp": 36000000,
       "isOld": true,
       "lastSeen": "2026/11/02",
-      "sinceLastSeen": 37
+      "sinceLastSeen": 38
     },
     "3653": {
       "maker_id": 9,
@@ -31,31 +31,7 @@
       "price_jp": 3300000,
       "isOld": true,
       "lastSeen": "2026/11/02",
-      "sinceLastSeen": 37
-    },
-    "1027": {
-      "maker_id": 65,
-      "maker_name": "DMC",
-      "car_id": 1027,
-      "car_name": "DeLorean S2 '04",
-      "car_group": "N",
-      "country_id": 3,
-      "country_name": "United States",
-      "country_code": "us",
-      "engine_swaps": [
-        {
-          "maker_id": 151,
-          "maker_name": "Roadster Shop",
-          "car_id": "3426",
-          "car_name": "Roadster Shop Rampage",
-          "engine_name": "LS7-Rampage"
-        }
-      ],
-      "price": 462300,
-      "price_jp": 46230000,
-      "isOld": false,
-      "lastSeen": "2026/11/02",
-      "sinceLastSeen": 37
+      "sinceLastSeen": 38
     },
     "3443": {
       "maker_id": 110,
@@ -71,31 +47,7 @@
       "price_jp": 17830000,
       "isOld": true,
       "lastSeen": "2026/11/03",
-      "sinceLastSeen": 36
-    },
-    "1985": {
-      "maker_id": 52,
-      "maker_name": "Pontiac",
-      "car_id": 1985,
-      "car_name": "Firebird Trans Am '78",
-      "car_group": "N",
-      "country_id": 3,
-      "country_name": "United States",
-      "country_code": "us",
-      "engine_swaps": [
-        {
-          "maker_id": 7,
-          "maker_name": "Chevrolet",
-          "car_id": "1480",
-          "car_name": "Corvette ZR1 (C6) '09",
-          "engine_name": "LS9-Corvette"
-        }
-      ],
-      "price": 86900,
-      "price_jp": 8690000,
-      "isOld": true,
-      "lastSeen": "2026/11/03",
-      "sinceLastSeen": 36
+      "sinceLastSeen": 37
     },
     "1541": {
       "maker_id": 5,
@@ -111,7 +63,7 @@
       "price_jp": 5500000,
       "isOld": false,
       "lastSeen": "2026/11/04",
-      "sinceLastSeen": 35
+      "sinceLastSeen": 36
     },
     "810": {
       "maker_id": 43,
@@ -135,7 +87,7 @@
       "price_jp": 5810000,
       "isOld": true,
       "lastSeen": "2026/11/05",
-      "sinceLastSeen": 34
+      "sinceLastSeen": 35
     },
     "1410": {
       "maker_id": 110,
@@ -151,7 +103,7 @@
       "price_jp": 29410000,
       "isOld": true,
       "lastSeen": "2026/11/05",
-      "sinceLastSeen": 34
+      "sinceLastSeen": 35
     },
     "3403": {
       "maker_id": 46,
@@ -175,7 +127,7 @@
       "price_jp": 4170000,
       "isOld": true,
       "lastSeen": "2026/11/05",
-      "sinceLastSeen": 34
+      "sinceLastSeen": 35
     },
     "3341": {
       "maker_id": 140,
@@ -199,7 +151,7 @@
       "price_jp": 17310000,
       "isOld": true,
       "lastSeen": "2026/11/06",
-      "sinceLastSeen": 33
+      "sinceLastSeen": 34
     },
     "24": {
       "maker_id": 28,
@@ -223,31 +175,7 @@
       "price_jp": 4970000,
       "isOld": true,
       "lastSeen": "2026/11/06",
-      "sinceLastSeen": 33
-    },
-    "204": {
-      "maker_id": 15,
-      "maker_name": "Honda",
-      "car_id": 204,
-      "car_name": "Civic Type R (EK) '98",
-      "car_group": "N",
-      "country_id": 2,
-      "country_name": "Japan",
-      "country_code": "jp",
-      "engine_swaps": [
-        {
-          "maker_id": 15,
-          "maker_name": "Honda",
-          "car_id": "3467",
-          "car_name": "Civic Type R Limited Edition (FK8) '20",
-          "engine_name": "K20C1-Civic-'20"
-        }
-      ],
-      "price": 51700,
-      "price_jp": 5170000,
-      "isOld": true,
-      "lastSeen": "2026/11/06",
-      "sinceLastSeen": 33
+      "sinceLastSeen": 34
     },
     "396": {
       "maker_id": 15,
@@ -271,31 +199,7 @@
       "price_jp": 44040000,
       "isOld": false,
       "lastSeen": "2026/11/06",
-      "sinceLastSeen": 33
-    },
-    "1426": {
-      "maker_id": 13,
-      "maker_name": "Ford",
-      "car_id": 1426,
-      "car_name": "Ford GT '06",
-      "car_group": "N",
-      "country_id": 3,
-      "country_name": "United States",
-      "country_code": "us",
-      "engine_swaps": [
-        {
-          "maker_id": 156,
-          "maker_name": "Greening Auto Company",
-          "car_id": "3522",
-          "car_name": "Maverick",
-          "engine_name": "Windsor-351-Maverick"
-        }
-      ],
-      "price": 395200,
-      "price_jp": 39520000,
-      "isOld": false,
-      "lastSeen": "2026/11/06",
-      "sinceLastSeen": 33
+      "sinceLastSeen": 34
     },
     "3612": {
       "maker_id": 43,
@@ -311,7 +215,7 @@
       "price_jp": 5260000,
       "isOld": true,
       "lastSeen": "2026/11/07",
-      "sinceLastSeen": 32
+      "sinceLastSeen": 33
     },
     "82": {
       "maker_id": 43,
@@ -335,7 +239,7 @@
       "price_jp": 18690000,
       "isOld": true,
       "lastSeen": "2026/11/07",
-      "sinceLastSeen": 32
+      "sinceLastSeen": 33
     },
     "1370": {
       "maker_id": 51,
@@ -359,7 +263,7 @@
       "price_jp": 2290000,
       "isOld": false,
       "lastSeen": "2026/11/07",
-      "sinceLastSeen": 32
+      "sinceLastSeen": 33
     },
     "207": {
       "maker_id": 43,
@@ -383,7 +287,7 @@
       "price_jp": 5490000,
       "isOld": true,
       "lastSeen": "2026/11/08",
-      "sinceLastSeen": 31
+      "sinceLastSeen": 32
     },
     "334": {
       "maker_id": 34,
@@ -407,7 +311,7 @@
       "price_jp": 7360000,
       "isOld": true,
       "lastSeen": "2026/11/09",
-      "sinceLastSeen": 30
+      "sinceLastSeen": 31
     },
     "3438": {
       "maker_id": 125,
@@ -431,7 +335,7 @@
       "price_jp": 5120000,
       "isOld": true,
       "lastSeen": "2026/11/09",
-      "sinceLastSeen": 30
+      "sinceLastSeen": 31
     },
     "688": {
       "maker_id": 15,
@@ -455,7 +359,7 @@
       "price_jp": 6150000,
       "isOld": true,
       "lastSeen": "2026/11/10",
-      "sinceLastSeen": 29
+      "sinceLastSeen": 30
     },
     "1373": {
       "maker_id": 11,
@@ -471,7 +375,7 @@
       "price_jp": 10380000,
       "isOld": false,
       "lastSeen": "2026/11/10",
-      "sinceLastSeen": 29
+      "sinceLastSeen": 30
     },
     "1544": {
       "maker_id": 110,
@@ -487,7 +391,7 @@
       "price_jp": 37560000,
       "isOld": false,
       "lastSeen": "2026/11/10",
-      "sinceLastSeen": 29
+      "sinceLastSeen": 30
     },
     "709": {
       "maker_id": 28,
@@ -518,7 +422,7 @@
       "price_jp": 5800000,
       "isOld": true,
       "lastSeen": "2026/11/10",
-      "sinceLastSeen": 29
+      "sinceLastSeen": 30
     },
     "205": {
       "maker_id": 21,
@@ -542,7 +446,7 @@
       "price_jp": 21920000,
       "isOld": false,
       "lastSeen": "2026/11/11",
-      "sinceLastSeen": 28
+      "sinceLastSeen": 29
     },
     "1523": {
       "maker_id": 12,
@@ -566,7 +470,7 @@
       "price_jp": 1880000,
       "isOld": true,
       "lastSeen": "2026/11/11",
-      "sinceLastSeen": 28
+      "sinceLastSeen": 29
     },
     "3431": {
       "maker_id": 136,
@@ -590,7 +494,7 @@
       "price_jp": 21130000,
       "isOld": true,
       "lastSeen": "2026/11/12",
-      "sinceLastSeen": 27
+      "sinceLastSeen": 28
     },
     "829": {
       "maker_id": 18,
@@ -614,7 +518,7 @@
       "price_jp": 10440000,
       "isOld": true,
       "lastSeen": "2026/11/12",
-      "sinceLastSeen": 27
+      "sinceLastSeen": 28
     },
     "3513": {
       "maker_id": 28,
@@ -645,7 +549,7 @@
       "price_jp": 4340000,
       "isOld": true,
       "lastSeen": "2026/11/13",
-      "sinceLastSeen": 26
+      "sinceLastSeen": 27
     },
     "3389": {
       "maker_id": 6,
@@ -669,7 +573,7 @@
       "price_jp": 6590000,
       "isOld": false,
       "lastSeen": "2026/11/13",
-      "sinceLastSeen": 26
+      "sinceLastSeen": 27
     },
     "1399": {
       "maker_id": 6,
@@ -693,7 +597,7 @@
       "price_jp": 7620000,
       "isOld": false,
       "lastSeen": "2026/11/14",
-      "sinceLastSeen": 25
+      "sinceLastSeen": 26
     },
     "187": {
       "maker_id": 44,
@@ -717,7 +621,7 @@
       "price_jp": 8240000,
       "isOld": true,
       "lastSeen": "2026/11/14",
-      "sinceLastSeen": 25
+      "sinceLastSeen": 26
     },
     "451": {
       "maker_id": 38,
@@ -741,7 +645,7 @@
       "price_jp": 17670000,
       "isOld": true,
       "lastSeen": "2026/11/14",
-      "sinceLastSeen": 25
+      "sinceLastSeen": 26
     },
     "3466": {
       "maker_id": 13,
@@ -765,7 +669,7 @@
       "price_jp": 18350000,
       "isOld": true,
       "lastSeen": "2026/11/14",
-      "sinceLastSeen": 25
+      "sinceLastSeen": 26
     },
     "1461": {
       "maker_id": 28,
@@ -796,7 +700,7 @@
       "price_jp": 4970000,
       "isOld": true,
       "lastSeen": "2026/11/14",
-      "sinceLastSeen": 25
+      "sinceLastSeen": 26
     },
     "1378": {
       "maker_id": 110,
@@ -812,7 +716,7 @@
       "price_jp": 20090000,
       "isOld": false,
       "lastSeen": "2026/11/15",
-      "sinceLastSeen": 24
+      "sinceLastSeen": 25
     },
     "3453": {
       "maker_id": 6,
@@ -836,7 +740,7 @@
       "price_jp": 7410000,
       "isOld": true,
       "lastSeen": "2026/11/15",
-      "sinceLastSeen": 24
+      "sinceLastSeen": 25
     },
     "3530": {
       "maker_id": 3,
@@ -860,7 +764,7 @@
       "price_jp": 17730000,
       "isOld": true,
       "lastSeen": "2026/11/15",
-      "sinceLastSeen": 24
+      "sinceLastSeen": 25
     },
     "489": {
       "maker_id": 28,
@@ -884,7 +788,7 @@
       "price_jp": 15740000,
       "isOld": true,
       "lastSeen": "2026/11/15",
-      "sinceLastSeen": 24
+      "sinceLastSeen": 25
     },
     "3564": {
       "maker_id": 32,
@@ -900,7 +804,7 @@
       "price_jp": 5240000,
       "isOld": true,
       "lastSeen": "2026/11/15",
-      "sinceLastSeen": 24
+      "sinceLastSeen": 25
     },
     "41": {
       "maker_id": 7,
@@ -924,7 +828,7 @@
       "price_jp": 5360000,
       "isOld": true,
       "lastSeen": "2026/11/16",
-      "sinceLastSeen": 23
+      "sinceLastSeen": 24
     },
     "3344": {
       "maker_id": 6,
@@ -948,7 +852,7 @@
       "price_jp": 16310000,
       "isOld": true,
       "lastSeen": "2026/11/16",
-      "sinceLastSeen": 23
+      "sinceLastSeen": 24
     },
     "3524": {
       "maker_id": 28,
@@ -972,7 +876,7 @@
       "price_jp": 38210000,
       "isOld": true,
       "lastSeen": "2026/11/16",
-      "sinceLastSeen": 23
+      "sinceLastSeen": 24
     },
     "1933": {
       "maker_id": 3,
@@ -988,7 +892,7 @@
       "price_jp": 2120000,
       "isOld": false,
       "lastSeen": "2026/11/16",
-      "sinceLastSeen": 23
+      "sinceLastSeen": 24
     },
     "48": {
       "maker_id": 28,
@@ -1012,7 +916,7 @@
       "price_jp": 10780000,
       "isOld": true,
       "lastSeen": "2026/11/17",
-      "sinceLastSeen": 22
+      "sinceLastSeen": 23
     },
     "37": {
       "maker_id": 15,
@@ -1036,7 +940,7 @@
       "price_jp": 5470000,
       "isOld": true,
       "lastSeen": "2026/11/18",
-      "sinceLastSeen": 21
+      "sinceLastSeen": 22
     },
     "514": {
       "maker_id": 15,
@@ -1060,7 +964,7 @@
       "price_jp": 9840000,
       "isOld": true,
       "lastSeen": "2026/11/18",
-      "sinceLastSeen": 21
+      "sinceLastSeen": 22
     },
     "931": {
       "maker_id": 25,
@@ -1084,7 +988,7 @@
       "price_jp": 8090000,
       "isOld": true,
       "lastSeen": "2026/11/18",
-      "sinceLastSeen": 21
+      "sinceLastSeen": 22
     },
     "1448": {
       "maker_id": 28,
@@ -1115,7 +1019,7 @@
       "price_jp": 6080000,
       "isOld": false,
       "lastSeen": "2026/11/19",
-      "sinceLastSeen": 20
+      "sinceLastSeen": 21
     },
     "3424": {
       "maker_id": 25,
@@ -1139,7 +1043,7 @@
       "price_jp": 9180000,
       "isOld": false,
       "lastSeen": "2026/11/20",
-      "sinceLastSeen": 19
+      "sinceLastSeen": 20
     },
     "1480": {
       "maker_id": 7,
@@ -1163,7 +1067,7 @@
       "price_jp": 10340000,
       "isOld": false,
       "lastSeen": "2026/11/20",
-      "sinceLastSeen": 19
+      "sinceLastSeen": 20
     },
     "3432": {
       "maker_id": 38,
@@ -1187,7 +1091,7 @@
       "price_jp": 4140000,
       "isOld": false,
       "lastSeen": "2026/11/20",
-      "sinceLastSeen": 19
+      "sinceLastSeen": 20
     },
     "1773": {
       "maker_id": 46,
@@ -1203,7 +1107,7 @@
       "price_jp": 3920000,
       "isOld": false,
       "lastSeen": "2026/11/20",
-      "sinceLastSeen": 19
+      "sinceLastSeen": 20
     },
     "1578": {
       "maker_id": 3,
@@ -1219,7 +1123,7 @@
       "price_jp": 29460000,
       "isOld": false,
       "lastSeen": "2026/11/21",
-      "sinceLastSeen": 18
+      "sinceLastSeen": 19
     },
     "1528": {
       "maker_id": 22,
@@ -1235,7 +1139,7 @@
       "price_jp": 50510000,
       "isOld": false,
       "lastSeen": "2026/11/21",
-      "sinceLastSeen": 18
+      "sinceLastSeen": 19
     },
     "135": {
       "maker_id": 15,
@@ -1259,7 +1163,7 @@
       "price_jp": 4200000,
       "isOld": true,
       "lastSeen": "2026/11/22",
-      "sinceLastSeen": 17
+      "sinceLastSeen": 18
     },
     "3570": {
       "maker_id": 7,
@@ -1275,7 +1179,7 @@
       "price_jp": 5610000,
       "isOld": false,
       "lastSeen": "2026/11/22",
-      "sinceLastSeen": 17
+      "sinceLastSeen": 18
     },
     "655": {
       "maker_id": 6,
@@ -1299,7 +1203,7 @@
       "price_jp": 5120000,
       "isOld": false,
       "lastSeen": "2026/11/22",
-      "sinceLastSeen": 17
+      "sinceLastSeen": 18
     },
     "729": {
       "maker_id": 34,
@@ -1323,7 +1227,7 @@
       "price_jp": 3930000,
       "isOld": false,
       "lastSeen": "2026/11/22",
-      "sinceLastSeen": 17
+      "sinceLastSeen": 18
     },
     "1778": {
       "maker_id": 46,
@@ -1347,7 +1251,7 @@
       "price_jp": 3290000,
       "isOld": true,
       "lastSeen": "2026/11/22",
-      "sinceLastSeen": 17
+      "sinceLastSeen": 18
     },
     "3454": {
       "maker_id": 6,
@@ -1363,7 +1267,7 @@
       "price_jp": 13930000,
       "isOld": true,
       "lastSeen": "2026/11/22",
-      "sinceLastSeen": 17
+      "sinceLastSeen": 18
     },
     "1481": {
       "maker_id": 112,
@@ -1387,7 +1291,7 @@
       "price_jp": 65970000,
       "isOld": true,
       "lastSeen": "2026/11/23",
-      "sinceLastSeen": 16
+      "sinceLastSeen": 17
     },
     "203": {
       "maker_id": 15,
@@ -1411,7 +1315,7 @@
       "price_jp": 5690000,
       "isOld": true,
       "lastSeen": "2026/11/23",
-      "sinceLastSeen": 16
+      "sinceLastSeen": 17
     },
     "3603": {
       "maker_id": 34,
@@ -1427,7 +1331,7 @@
       "price_jp": 1240000,
       "isOld": true,
       "lastSeen": "2026/11/23",
-      "sinceLastSeen": 16
+      "sinceLastSeen": 17
     },
     "345": {
       "maker_id": 43,
@@ -1443,7 +1347,7 @@
       "price_jp": 10610000,
       "isOld": null,
       "lastSeen": "2026/11/23",
-      "sinceLastSeen": 16
+      "sinceLastSeen": 17
     },
     "374": {
       "maker_id": 21,
@@ -1467,7 +1371,7 @@
       "price_jp": 5080000,
       "isOld": true,
       "lastSeen": "2026/11/24",
-      "sinceLastSeen": 15
+      "sinceLastSeen": 16
     },
     "3551": {
       "maker_id": 6,
@@ -1491,7 +1395,7 @@
       "price_jp": 8630000,
       "isOld": true,
       "lastSeen": "2026/11/24",
-      "sinceLastSeen": 15
+      "sinceLastSeen": 16
     },
     "173": {
       "maker_id": 34,
@@ -1515,7 +1419,7 @@
       "price_jp": 15310000,
       "isOld": true,
       "lastSeen": "2026/11/24",
-      "sinceLastSeen": 15
+      "sinceLastSeen": 16
     },
     "210": {
       "maker_id": 28,
@@ -1539,7 +1443,7 @@
       "price_jp": 38870000,
       "isOld": false,
       "lastSeen": "2026/11/24",
-      "sinceLastSeen": 15
+      "sinceLastSeen": 16
     },
     "1729": {
       "maker_id": 13,
@@ -1563,7 +1467,7 @@
       "price_jp": 4120000,
       "isOld": true,
       "lastSeen": "2026/11/26",
-      "sinceLastSeen": 13
+      "sinceLastSeen": 14
     },
     "3377": {
       "maker_id": 11,
@@ -1579,7 +1483,7 @@
       "price_jp": 6520000,
       "isOld": true,
       "lastSeen": "2026/11/27",
-      "sinceLastSeen": 12
+      "sinceLastSeen": 13
     },
     "1671": {
       "maker_id": 46,
@@ -1603,7 +1507,7 @@
       "price_jp": 5400000,
       "isOld": true,
       "lastSeen": "2026/11/27",
-      "sinceLastSeen": 12
+      "sinceLastSeen": 13
     },
     "1689": {
       "maker_id": 15,
@@ -1627,7 +1531,7 @@
       "price_jp": 12350000,
       "isOld": null,
       "lastSeen": "2026/11/27",
-      "sinceLastSeen": 12
+      "sinceLastSeen": 13
     },
     "3567": {
       "maker_id": 34,
@@ -1643,7 +1547,7 @@
       "price_jp": 1350000,
       "isOld": false,
       "lastSeen": "2026/11/28",
-      "sinceLastSeen": 11
+      "sinceLastSeen": 12
     },
     "3547": {
       "maker_id": 34,
@@ -1659,7 +1563,7 @@
       "price_jp": 2540000,
       "isOld": true,
       "lastSeen": "2026/11/28",
-      "sinceLastSeen": 11
+      "sinceLastSeen": 12
     },
     "779": {
       "maker_id": 39,
@@ -1683,7 +1587,7 @@
       "price_jp": 2000000,
       "isOld": true,
       "lastSeen": "2026/11/29",
-      "sinceLastSeen": 10
+      "sinceLastSeen": 11
     },
     "3439": {
       "maker_id": 136,
@@ -1707,7 +1611,7 @@
       "price_jp": 22680000,
       "isOld": true,
       "lastSeen": "2026/11/29",
-      "sinceLastSeen": 10
+      "sinceLastSeen": 11
     },
     "3575": {
       "maker_id": 12,
@@ -1723,7 +1627,7 @@
       "price_jp": 1030000,
       "isOld": true,
       "lastSeen": "2026/11/29",
-      "sinceLastSeen": 10
+      "sinceLastSeen": 11
     },
     "1402": {
       "maker_id": 11,
@@ -1739,7 +1643,7 @@
       "price_jp": 11220000,
       "isOld": false,
       "lastSeen": "2026/11/30",
-      "sinceLastSeen": 9
+      "sinceLastSeen": 10
     },
     "843": {
       "maker_id": 43,
@@ -1763,7 +1667,7 @@
       "price_jp": 11520000,
       "isOld": true,
       "lastSeen": "2026/11/30",
-      "sinceLastSeen": 9
+      "sinceLastSeen": 10
     },
     "1539": {
       "maker_id": 116,
@@ -1779,7 +1683,7 @@
       "price_jp": 14600000,
       "isOld": false,
       "lastSeen": "2026/11/30",
-      "sinceLastSeen": 9
+      "sinceLastSeen": 10
     },
     "3422": {
       "maker_id": 6,
@@ -1803,7 +1707,7 @@
       "price_jp": 22480000,
       "isOld": true,
       "lastSeen": "2026/12/01",
-      "sinceLastSeen": 8
+      "sinceLastSeen": 9
     },
     "78": {
       "maker_id": 28,
@@ -1834,7 +1738,7 @@
       "price_jp": 5760000,
       "isOld": true,
       "lastSeen": "2026/12/01",
-      "sinceLastSeen": 8
+      "sinceLastSeen": 9
     },
     "3398": {
       "maker_id": 35,
@@ -1850,7 +1754,7 @@
       "price_jp": 80880000,
       "isOld": false,
       "lastSeen": "2026/12/02",
-      "sinceLastSeen": 7
+      "sinceLastSeen": 8
     },
     "1895": {
       "maker_id": 110,
@@ -1866,7 +1770,7 @@
       "price_jp": 34600000,
       "isOld": true,
       "lastSeen": "2026/12/02",
-      "sinceLastSeen": 7
+      "sinceLastSeen": 8
     },
     "1507": {
       "maker_id": 153,
@@ -1882,7 +1786,7 @@
       "price_jp": 31550000,
       "isOld": false,
       "lastSeen": "2026/12/02",
-      "sinceLastSeen": 7
+      "sinceLastSeen": 8
     },
     "3384": {
       "maker_id": 25,
@@ -1913,7 +1817,7 @@
       "price_jp": 4930000,
       "isOld": true,
       "lastSeen": "2026/12/03",
-      "sinceLastSeen": 6
+      "sinceLastSeen": 7
     },
     "3573": {
       "maker_id": 9,
@@ -1937,7 +1841,7 @@
       "price_jp": 2450000,
       "isOld": true,
       "lastSeen": "2026/12/03",
-      "sinceLastSeen": 6
+      "sinceLastSeen": 7
     },
     "1537": {
       "maker_id": 43,
@@ -1953,7 +1857,7 @@
       "price_jp": 2080000,
       "isOld": false,
       "lastSeen": "2026/12/03",
-      "sinceLastSeen": 6
+      "sinceLastSeen": 7
     },
     "1990": {
       "maker_id": 112,
@@ -1969,7 +1873,7 @@
       "price_jp": 77800000,
       "isOld": true,
       "lastSeen": "2026/12/03",
-      "sinceLastSeen": 6
+      "sinceLastSeen": 7
     },
     "919": {
       "maker_id": 28,
@@ -2000,7 +1904,7 @@
       "price_jp": 3250000,
       "isOld": true,
       "lastSeen": "2026/12/04",
-      "sinceLastSeen": 5
+      "sinceLastSeen": 6
     },
     "1893": {
       "maker_id": 6,
@@ -2016,7 +1920,7 @@
       "price_jp": 26540000,
       "isOld": false,
       "lastSeen": "2026/12/04",
-      "sinceLastSeen": 5
+      "sinceLastSeen": 6
     },
     "1722": {
       "maker_id": 117,
@@ -2032,7 +1936,7 @@
       "price_jp": 19390000,
       "isOld": false,
       "lastSeen": "2026/12/05",
-      "sinceLastSeen": 4
+      "sinceLastSeen": 5
     },
     "3563": {
       "maker_id": 15,
@@ -2056,7 +1960,7 @@
       "price_jp": 5510000,
       "isOld": true,
       "lastSeen": "2026/12/05",
-      "sinceLastSeen": 4
+      "sinceLastSeen": 5
     },
     "3434": {
       "maker_id": 110,
@@ -2072,7 +1976,7 @@
       "price_jp": 38740000,
       "isOld": true,
       "lastSeen": "2026/12/05",
-      "sinceLastSeen": 4
+      "sinceLastSeen": 5
     },
     "137": {
       "maker_id": 15,
@@ -2096,7 +2000,7 @@
       "price_jp": 1500000,
       "isOld": true,
       "lastSeen": "2026/12/05",
-      "sinceLastSeen": 4
+      "sinceLastSeen": 5
     },
     "201": {
       "maker_id": 21,
@@ -2120,7 +2024,7 @@
       "price_jp": 2960000,
       "isOld": true,
       "lastSeen": "2026/12/06",
-      "sinceLastSeen": 3
+      "sinceLastSeen": 4
     },
     "102": {
       "maker_id": 28,
@@ -2144,7 +2048,7 @@
       "price_jp": 17970000,
       "isOld": true,
       "lastSeen": "2026/12/06",
-      "sinceLastSeen": 3
+      "sinceLastSeen": 4
     },
     "773": {
       "maker_id": 28,
@@ -2168,7 +2072,7 @@
       "price_jp": 17110000,
       "isOld": true,
       "lastSeen": "2026/12/06",
-      "sinceLastSeen": 3
+      "sinceLastSeen": 4
     },
     "942": {
       "maker_id": 7,
@@ -2192,7 +2096,7 @@
       "price_jp": 9090000,
       "isOld": true,
       "lastSeen": "2026/12/07",
-      "sinceLastSeen": 2
+      "sinceLastSeen": 3
     },
     "3549": {
       "maker_id": 69,
@@ -2208,7 +2112,7 @@
       "price_jp": 4860000,
       "isOld": true,
       "lastSeen": "2026/12/07",
-      "sinceLastSeen": 2
+      "sinceLastSeen": 3
     },
     "967": {
       "maker_id": 21,
@@ -2224,7 +2128,7 @@
       "price_jp": 6760000,
       "isOld": true,
       "lastSeen": "2026/12/07",
-      "sinceLastSeen": 2
+      "sinceLastSeen": 3
     },
     "211": {
       "maker_id": 25,
@@ -2248,7 +2152,7 @@
       "price_jp": 6880000,
       "isOld": true,
       "lastSeen": "2026/12/07",
-      "sinceLastSeen": 2
+      "sinceLastSeen": 3
     },
     "379": {
       "maker_id": 38,
@@ -2272,7 +2176,7 @@
       "price_jp": 5710000,
       "isOld": true,
       "lastSeen": "2026/12/07",
-      "sinceLastSeen": 2
+      "sinceLastSeen": 3
     },
     "3611": {
       "maker_id": 43,
@@ -2288,7 +2192,7 @@
       "price_jp": 5380000,
       "isOld": true,
       "lastSeen": "2026/12/08",
-      "sinceLastSeen": 1
+      "sinceLastSeen": 2
     },
     "1506": {
       "maker_id": 112,
@@ -2304,7 +2208,7 @@
       "price_jp": 23690000,
       "isOld": false,
       "lastSeen": "2026/12/08",
-      "sinceLastSeen": 1
+      "sinceLastSeen": 2
     },
     "1973": {
       "maker_id": 125,
@@ -2320,7 +2224,7 @@
       "price_jp": 2350000,
       "isOld": false,
       "lastSeen": "2026/12/08",
-      "sinceLastSeen": 1
+      "sinceLastSeen": 2
     },
     "63": {
       "maker_id": 43,
@@ -2344,7 +2248,119 @@
       "price_jp": 5020000,
       "isOld": true,
       "lastSeen": "2026/12/08",
+      "sinceLastSeen": 2
+    },
+    "1504": {
+      "maker_id": 110,
+      "maker_name": "Ferrari",
+      "car_id": 1504,
+      "car_name": "458 Italia '09",
+      "car_group": "N",
+      "country_id": 7,
+      "country_name": "Italy",
+      "country_code": "it",
+      "engine_swaps": [],
+      "price": 244300,
+      "price_jp": 24430000,
+      "isOld": false,
+      "lastSeen": "2026/12/09",
       "sinceLastSeen": 1
+    },
+    "1027": {
+      "maker_id": 65,
+      "maker_name": "DMC",
+      "car_id": 1027,
+      "car_name": "DeLorean S2 '04",
+      "car_group": "N",
+      "country_id": 3,
+      "country_name": "United States",
+      "country_code": "us",
+      "engine_swaps": [
+        {
+          "maker_id": 151,
+          "maker_name": "Roadster Shop",
+          "car_id": "3426",
+          "car_name": "Roadster Shop Rampage",
+          "engine_name": "LS7-Rampage"
+        }
+      ],
+      "price": 462300,
+      "price_jp": 46230000,
+      "isOld": false,
+      "lastSeen": "2026/12/10",
+      "sinceLastSeen": 0
+    },
+    "1985": {
+      "maker_id": 52,
+      "maker_name": "Pontiac",
+      "car_id": 1985,
+      "car_name": "Firebird Trans Am '78",
+      "car_group": "N",
+      "country_id": 3,
+      "country_name": "United States",
+      "country_code": "us",
+      "engine_swaps": [
+        {
+          "maker_id": 7,
+          "maker_name": "Chevrolet",
+          "car_id": "1480",
+          "car_name": "Corvette ZR1 (C6) '09",
+          "engine_name": "LS9-Corvette"
+        }
+      ],
+      "price": 86900,
+      "price_jp": 8690000,
+      "isOld": true,
+      "lastSeen": "2026/12/10",
+      "sinceLastSeen": 0
+    },
+    "204": {
+      "maker_id": 15,
+      "maker_name": "Honda",
+      "car_id": 204,
+      "car_name": "Civic Type R (EK) '98",
+      "car_group": "N",
+      "country_id": 2,
+      "country_name": "Japan",
+      "country_code": "jp",
+      "engine_swaps": [
+        {
+          "maker_id": 15,
+          "maker_name": "Honda",
+          "car_id": "3467",
+          "car_name": "Civic Type R Limited Edition (FK8) '20",
+          "engine_name": "K20C1-Civic-'20"
+        }
+      ],
+      "price": 51700,
+      "price_jp": 5170000,
+      "isOld": true,
+      "lastSeen": "2026/12/10",
+      "sinceLastSeen": 0
+    },
+    "1426": {
+      "maker_id": 13,
+      "maker_name": "Ford",
+      "car_id": 1426,
+      "car_name": "Ford GT '06",
+      "car_group": "N",
+      "country_id": 3,
+      "country_name": "United States",
+      "country_code": "us",
+      "engine_swaps": [
+        {
+          "maker_id": 156,
+          "maker_name": "Greening Auto Company",
+          "car_id": "3522",
+          "car_name": "Maverick",
+          "engine_name": "Windsor-351-Maverick"
+        }
+      ],
+      "price": 395200,
+      "price_jp": 39520000,
+      "isOld": false,
+      "lastSeen": "2026/12/10",
+      "sinceLastSeen": 0
     },
     "51": {
       "maker_id": 25,
@@ -2359,7 +2375,7 @@
       "price": 26200,
       "price_jp": 2620000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "3471": {
@@ -2383,7 +2399,7 @@
       "price": 65500,
       "price_jp": 6550000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "1384": {
@@ -2407,7 +2423,7 @@
       "price": 31000,
       "price_jp": 3100000,
       "isOld": false,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "959": {
@@ -2423,7 +2439,7 @@
       "price": 49800,
       "price_jp": 4980000,
       "isOld": false,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "3442": {
@@ -2447,7 +2463,7 @@
       "price": 28900,
       "price_jp": 2890000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "3555": {
@@ -2471,7 +2487,7 @@
       "price": 128900,
       "price_jp": 12890000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "104": {
@@ -2495,7 +2511,7 @@
       "price": 84800,
       "price_jp": 8480000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "1385": {
@@ -2511,7 +2527,7 @@
       "price": 12900,
       "price_jp": 1290000,
       "isOld": false,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "3404": {
@@ -2535,7 +2551,7 @@
       "price": 500000,
       "price_jp": 50000000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "3385": {
@@ -2559,7 +2575,7 @@
       "price": 250000,
       "price_jp": 25000000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "1545": {
@@ -2575,7 +2591,7 @@
       "price": 345300,
       "price_jp": 34530000,
       "isOld": false,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "145": {
@@ -2591,7 +2607,7 @@
       "price": 14300,
       "price_jp": 1430000,
       "isOld": false,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "1458": {
@@ -2615,7 +2631,7 @@
       "price": 36500,
       "price_jp": 3650000,
       "isOld": false,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "1796": {
@@ -2639,7 +2655,7 @@
       "price": 137300,
       "price_jp": 13730000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "3356": {
@@ -2663,7 +2679,7 @@
       "price": 42800,
       "price_jp": 4280000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "3359": {
@@ -2687,7 +2703,7 @@
       "price": 138000,
       "price_jp": 13800000,
       "isOld": false,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "821": {
@@ -2711,7 +2727,7 @@
       "price": 57000,
       "price_jp": 5700000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "1527": {
@@ -2727,7 +2743,7 @@
       "price": 12500,
       "price_jp": 1250000,
       "isOld": false,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "799": {
@@ -2751,7 +2767,7 @@
       "price": 64800,
       "price_jp": 6480000,
       "isOld": false,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "533": {
@@ -2767,7 +2783,7 @@
       "price": 539800,
       "price_jp": 53980000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "293": {
@@ -2791,7 +2807,7 @@
       "price": 390600,
       "price_jp": 39060000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "1542": {
@@ -2815,7 +2831,7 @@
       "price": 47000,
       "price_jp": 4700000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "1508": {
@@ -2839,7 +2855,7 @@
       "price": 165200,
       "price_jp": 16520000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "3358": {
@@ -2855,7 +2871,7 @@
       "price": 155800,
       "price_jp": 15580000,
       "isOld": false,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "301": {
@@ -2879,7 +2895,7 @@
       "price": 46300,
       "price_jp": 4630000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "1365": {
@@ -2895,23 +2911,7 @@
       "price": 145700,
       "price_jp": 14570000,
       "isOld": false,
-      "lastSeen": "2026/12/09",
-      "sinceLastSeen": 0
-    },
-    "1504": {
-      "maker_id": 110,
-      "maker_name": "Ferrari",
-      "car_id": 1504,
-      "car_name": "458 Italia '09",
-      "car_group": "N",
-      "country_id": 7,
-      "country_name": "Italy",
-      "country_code": "it",
-      "engine_swaps": [],
-      "price": 244300,
-      "price_jp": 24430000,
-      "isOld": false,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "1044": {
@@ -2927,7 +2927,7 @@
       "price": 43800,
       "price_jp": 4380000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     }
   },
@@ -2946,7 +2946,7 @@
       "price_jp": 350000000,
       "isOld": true,
       "lastSeen": "2026/09/17",
-      "sinceLastSeen": 83
+      "sinceLastSeen": 84
     },
     "665": {
       "maker_id": 55,
@@ -2970,7 +2970,7 @@
       "price_jp": 45000000,
       "isOld": true,
       "lastSeen": "2026/09/18",
-      "sinceLastSeen": 82
+      "sinceLastSeen": 83
     },
     "296": {
       "maker_id": 21,
@@ -2986,23 +2986,7 @@
       "price_jp": 330000000,
       "isOld": true,
       "lastSeen": "2026/09/19",
-      "sinceLastSeen": 81
-    },
-    "3441": {
-      "maker_id": 22,
-      "maker_name": "Mercedes-Benz",
-      "car_id": 3441,
-      "car_name": "300 SL (W194) '52",
-      "car_group": "X",
-      "country_id": 5,
-      "country_name": "Germany",
-      "country_code": "de",
-      "engine_swaps": [],
-      "price": 20000000,
-      "price_jp": 2000000000,
-      "isOld": true,
-      "lastSeen": "2026/09/19",
-      "sinceLastSeen": 81
+      "sinceLastSeen": 82
     },
     "1935": {
       "maker_id": 13,
@@ -3018,7 +3002,7 @@
       "price_jp": 670000000,
       "isOld": true,
       "lastSeen": "2026/09/23",
-      "sinceLastSeen": 77
+      "sinceLastSeen": 78
     },
     "1645": {
       "maker_id": 3,
@@ -3034,7 +3018,7 @@
       "price_jp": 385000000,
       "isOld": true,
       "lastSeen": "2026/09/23",
-      "sinceLastSeen": 77
+      "sinceLastSeen": 78
     },
     "3457": {
       "maker_id": 86,
@@ -3050,7 +3034,7 @@
       "price_jp": 33000000,
       "isOld": true,
       "lastSeen": "2026/09/25",
-      "sinceLastSeen": 75
+      "sinceLastSeen": 76
     },
     "1925": {
       "maker_id": 36,
@@ -3074,7 +3058,7 @@
       "price_jp": 50100000,
       "isOld": true,
       "lastSeen": "2026/09/25",
-      "sinceLastSeen": 75
+      "sinceLastSeen": 76
     },
     "3430": {
       "maker_id": 146,
@@ -3098,7 +3082,7 @@
       "price_jp": 3350000,
       "isOld": true,
       "lastSeen": "2026/09/29",
-      "sinceLastSeen": 71
+      "sinceLastSeen": 72
     },
     "837": {
       "maker_id": 28,
@@ -3122,7 +3106,7 @@
       "price_jp": 19400000,
       "isOld": true,
       "lastSeen": "2026/10/01",
-      "sinceLastSeen": 69
+      "sinceLastSeen": 70
     },
     "3514": {
       "maker_id": 9,
@@ -3146,7 +3130,7 @@
       "price_jp": 4460000,
       "isOld": true,
       "lastSeen": "2026/10/02",
-      "sinceLastSeen": 68
+      "sinceLastSeen": 69
     },
     "3525": {
       "maker_id": 15,
@@ -3162,7 +3146,7 @@
       "price_jp": 250000000,
       "isOld": true,
       "lastSeen": "2026/10/03",
-      "sinceLastSeen": 67
+      "sinceLastSeen": 68
     },
     "3437": {
       "maker_id": 140,
@@ -3178,7 +3162,7 @@
       "price_jp": 31000000,
       "isOld": true,
       "lastSeen": "2026/10/03",
-      "sinceLastSeen": 67
+      "sinceLastSeen": 68
     },
     "315": {
       "maker_id": 36,
@@ -3194,7 +3178,7 @@
       "price_jp": 270000000,
       "isOld": true,
       "lastSeen": "2026/10/03",
-      "sinceLastSeen": 67
+      "sinceLastSeen": 68
     },
     "31": {
       "maker_id": 7,
@@ -3218,7 +3202,7 @@
       "price_jp": 10100000,
       "isOld": true,
       "lastSeen": "2026/10/04",
-      "sinceLastSeen": 66
+      "sinceLastSeen": 67
     },
     "1927": {
       "maker_id": 5,
@@ -3234,7 +3218,7 @@
       "price_jp": 170000000,
       "isOld": true,
       "lastSeen": "2026/10/04",
-      "sinceLastSeen": 66
+      "sinceLastSeen": 67
     },
     "575": {
       "maker_id": 22,
@@ -3258,7 +3242,7 @@
       "price_jp": 25000000,
       "isOld": true,
       "lastSeen": "2026/10/06",
-      "sinceLastSeen": 64
+      "sinceLastSeen": 65
     },
     "3446": {
       "maker_id": 136,
@@ -3274,7 +3258,7 @@
       "price_jp": 495000000,
       "isOld": true,
       "lastSeen": "2026/10/07",
-      "sinceLastSeen": 63
+      "sinceLastSeen": 64
     },
     "140": {
       "maker_id": 15,
@@ -3290,7 +3274,7 @@
       "price_jp": 165000000,
       "isOld": true,
       "lastSeen": "2026/10/09",
-      "sinceLastSeen": 61
+      "sinceLastSeen": 62
     },
     "3428": {
       "maker_id": 22,
@@ -3306,7 +3290,7 @@
       "price_jp": 1300000000,
       "isOld": true,
       "lastSeen": "2026/10/10",
-      "sinceLastSeen": 60
+      "sinceLastSeen": 61
     },
     "3538": {
       "maker_id": 11,
@@ -3330,7 +3314,7 @@
       "price_jp": 13400000,
       "isOld": true,
       "lastSeen": "2026/10/12",
-      "sinceLastSeen": 58
+      "sinceLastSeen": 59
     },
     "387": {
       "maker_id": 22,
@@ -3346,7 +3330,7 @@
       "price_jp": 165000000,
       "isOld": true,
       "lastSeen": "2026/10/12",
-      "sinceLastSeen": 58
+      "sinceLastSeen": 59
     },
     "485": {
       "maker_id": 28,
@@ -3362,7 +3346,7 @@
       "price_jp": 160000000,
       "isOld": true,
       "lastSeen": "2026/10/13",
-      "sinceLastSeen": 57
+      "sinceLastSeen": 58
     },
     "1931": {
       "maker_id": 110,
@@ -3378,7 +3362,7 @@
       "price_jp": 660000000,
       "isOld": true,
       "lastSeen": "2026/10/14",
-      "sinceLastSeen": 56
+      "sinceLastSeen": 57
     },
     "3445": {
       "maker_id": 4,
@@ -3394,7 +3378,7 @@
       "price_jp": 88300000,
       "isOld": true,
       "lastSeen": "2026/10/16",
-      "sinceLastSeen": 54
+      "sinceLastSeen": 55
     },
     "1926": {
       "maker_id": 36,
@@ -3410,7 +3394,7 @@
       "price_jp": 2000000000,
       "isOld": true,
       "lastSeen": "2026/10/17",
-      "sinceLastSeen": 53
+      "sinceLastSeen": 54
     },
     "3557": {
       "maker_id": 22,
@@ -3426,7 +3410,7 @@
       "price_jp": 2000000000,
       "isOld": true,
       "lastSeen": "2026/10/18",
-      "sinceLastSeen": 52
+      "sinceLastSeen": 53
     },
     "1470": {
       "maker_id": 43,
@@ -3442,7 +3426,7 @@
       "price_jp": 160000000,
       "isOld": true,
       "lastSeen": "2026/10/18",
-      "sinceLastSeen": 52
+      "sinceLastSeen": 53
     },
     "3376": {
       "maker_id": 17,
@@ -3458,7 +3442,7 @@
       "price_jp": 530000000,
       "isOld": true,
       "lastSeen": "2026/10/19",
-      "sinceLastSeen": 51
+      "sinceLastSeen": 52
     },
     "3490": {
       "maker_id": 136,
@@ -3474,7 +3458,7 @@
       "price_jp": 225000000,
       "isOld": true,
       "lastSeen": "2026/10/19",
-      "sinceLastSeen": 51
+      "sinceLastSeen": 52
     },
     "116": {
       "maker_id": 43,
@@ -3490,7 +3474,7 @@
       "price_jp": 250000000,
       "isOld": true,
       "lastSeen": "2026/10/20",
-      "sinceLastSeen": 50
+      "sinceLastSeen": 51
     },
     "1975": {
       "maker_id": 21,
@@ -3506,7 +3490,7 @@
       "price_jp": 60000000,
       "isOld": true,
       "lastSeen": "2026/10/22",
-      "sinceLastSeen": 48
+      "sinceLastSeen": 49
     },
     "1484": {
       "maker_id": 112,
@@ -3522,7 +3506,7 @@
       "price_jp": 125000000,
       "isOld": true,
       "lastSeen": "2026/10/24",
-      "sinceLastSeen": 46
+      "sinceLastSeen": 47
     },
     "3475": {
       "maker_id": 117,
@@ -3538,7 +3522,7 @@
       "price_jp": 1200000000,
       "isOld": true,
       "lastSeen": "2026/10/24",
-      "sinceLastSeen": 46
+      "sinceLastSeen": 47
     },
     "3520": {
       "maker_id": 155,
@@ -3562,7 +3546,7 @@
       "price_jp": 100000000,
       "isOld": true,
       "lastSeen": "2026/10/25",
-      "sinceLastSeen": 45
+      "sinceLastSeen": 46
     },
     "1984": {
       "maker_id": 117,
@@ -3578,7 +3562,7 @@
       "price_jp": 2000000000,
       "isOld": true,
       "lastSeen": "2026/10/25",
-      "sinceLastSeen": 45
+      "sinceLastSeen": 46
     },
     "543": {
       "maker_id": 17,
@@ -3602,7 +3586,7 @@
       "price_jp": 60400000,
       "isOld": true,
       "lastSeen": "2026/10/27",
-      "sinceLastSeen": 43
+      "sinceLastSeen": 44
     },
     "761": {
       "maker_id": 18,
@@ -3618,7 +3602,7 @@
       "price_jp": 30000000,
       "isOld": true,
       "lastSeen": "2026/10/27",
-      "sinceLastSeen": 43
+      "sinceLastSeen": 44
     },
     "3493": {
       "maker_id": 28,
@@ -3634,7 +3618,7 @@
       "price_jp": 115000000,
       "isOld": true,
       "lastSeen": "2026/10/27",
-      "sinceLastSeen": 43
+      "sinceLastSeen": 44
     },
     "3489": {
       "maker_id": 116,
@@ -3650,7 +3634,7 @@
       "price_jp": 280000000,
       "isOld": true,
       "lastSeen": "2026/10/28",
-      "sinceLastSeen": 42
+      "sinceLastSeen": 43
     },
     "683": {
       "maker_id": 15,
@@ -3666,7 +3650,7 @@
       "price_jp": 12500000,
       "isOld": true,
       "lastSeen": "2026/10/28",
-      "sinceLastSeen": 42
+      "sinceLastSeen": 43
     },
     "1900": {
       "maker_id": 55,
@@ -3682,7 +3666,7 @@
       "price_jp": 300000000,
       "isOld": true,
       "lastSeen": "2026/10/29",
-      "sinceLastSeen": 41
+      "sinceLastSeen": 42
     },
     "3421": {
       "maker_id": 116,
@@ -3698,7 +3682,7 @@
       "price_jp": 6000000,
       "isOld": true,
       "lastSeen": "2026/10/29",
-      "sinceLastSeen": 41
+      "sinceLastSeen": 42
     },
     "365": {
       "maker_id": 3,
@@ -3714,7 +3698,7 @@
       "price_jp": 65000000,
       "isOld": true,
       "lastSeen": "2026/10/30",
-      "sinceLastSeen": 40
+      "sinceLastSeen": 41
     },
     "3362": {
       "maker_id": 110,
@@ -3730,7 +3714,7 @@
       "price_jp": 790000000,
       "isOld": true,
       "lastSeen": "2026/11/02",
-      "sinceLastSeen": 37
+      "sinceLastSeen": 38
     },
     "3519": {
       "maker_id": 136,
@@ -3746,7 +3730,7 @@
       "price_jp": 250000000,
       "isOld": true,
       "lastSeen": "2026/11/05",
-      "sinceLastSeen": 34
+      "sinceLastSeen": 35
     },
     "3373": {
       "maker_id": 136,
@@ -3762,7 +3746,7 @@
       "price_jp": 120000000,
       "isOld": true,
       "lastSeen": "2026/11/05",
-      "sinceLastSeen": 34
+      "sinceLastSeen": 35
     },
     "3375": {
       "maker_id": 136,
@@ -3786,7 +3770,7 @@
       "price_jp": 60600000,
       "isOld": true,
       "lastSeen": "2026/11/06",
-      "sinceLastSeen": 33
+      "sinceLastSeen": 34
     },
     "2011": {
       "maker_id": 110,
@@ -3802,7 +3786,7 @@
       "price_jp": 200000000,
       "isOld": true,
       "lastSeen": "2026/11/07",
-      "sinceLastSeen": 32
+      "sinceLastSeen": 33
     },
     "818": {
       "maker_id": 7,
@@ -3826,7 +3810,7 @@
       "price_jp": 25500000,
       "isOld": true,
       "lastSeen": "2026/11/08",
-      "sinceLastSeen": 31
+      "sinceLastSeen": 32
     },
     "3361": {
       "maker_id": 17,
@@ -3842,7 +3826,7 @@
       "price_jp": 19300000,
       "isOld": true,
       "lastSeen": "2026/11/10",
-      "sinceLastSeen": 29
+      "sinceLastSeen": 30
     },
     "3410": {
       "maker_id": 136,
@@ -3858,7 +3842,7 @@
       "price_jp": 2000000000,
       "isOld": true,
       "lastSeen": "2026/11/11",
-      "sinceLastSeen": 28
+      "sinceLastSeen": 29
     },
     "36": {
       "maker_id": 7,
@@ -3874,7 +3858,7 @@
       "price_jp": 17900000,
       "isOld": true,
       "lastSeen": "2026/11/11",
-      "sinceLastSeen": 28
+      "sinceLastSeen": 29
     },
     "1069": {
       "maker_id": 93,
@@ -3890,7 +3874,7 @@
       "price_jp": 250000000,
       "isOld": true,
       "lastSeen": "2026/11/12",
-      "sinceLastSeen": 27
+      "sinceLastSeen": 28
     },
     "3429": {
       "maker_id": 28,
@@ -3921,7 +3905,7 @@
       "price_jp": 29000000,
       "isOld": true,
       "lastSeen": "2026/11/13",
-      "sinceLastSeen": 26
+      "sinceLastSeen": 27
     },
     "3444": {
       "maker_id": 13,
@@ -3945,7 +3929,7 @@
       "price_jp": 22500000,
       "isOld": null,
       "lastSeen": "2026/11/14",
-      "sinceLastSeen": 25
+      "sinceLastSeen": 26
     },
     "2018": {
       "maker_id": 110,
@@ -3961,7 +3945,7 @@
       "price_jp": 62000000,
       "isOld": true,
       "lastSeen": "2026/11/15",
-      "sinceLastSeen": 24
+      "sinceLastSeen": 25
     },
     "1540": {
       "maker_id": 117,
@@ -3977,7 +3961,7 @@
       "price_jp": 2000000000,
       "isOld": true,
       "lastSeen": "2026/11/16",
-      "sinceLastSeen": 23
+      "sinceLastSeen": 24
     },
     "1551": {
       "maker_id": 110,
@@ -3993,7 +3977,7 @@
       "price_jp": 2000000000,
       "isOld": true,
       "lastSeen": "2026/11/17",
-      "sinceLastSeen": 22
+      "sinceLastSeen": 23
     },
     "836": {
       "maker_id": 28,
@@ -4017,7 +4001,7 @@
       "price_jp": 53700000,
       "isOld": true,
       "lastSeen": "2026/11/19",
-      "sinceLastSeen": 20
+      "sinceLastSeen": 21
     },
     "3363": {
       "maker_id": 4,
@@ -4033,7 +4017,7 @@
       "price_jp": 600000000,
       "isOld": true,
       "lastSeen": "2026/11/20",
-      "sinceLastSeen": 19
+      "sinceLastSeen": 20
     },
     "105": {
       "maker_id": 32,
@@ -4049,7 +4033,7 @@
       "price_jp": 100000000,
       "isOld": true,
       "lastSeen": "2026/11/20",
-      "sinceLastSeen": 19
+      "sinceLastSeen": 20
     },
     "3505": {
       "maker_id": 140,
@@ -4065,7 +4049,7 @@
       "price_jp": 50000000,
       "isOld": null,
       "lastSeen": "2026/11/21",
-      "sinceLastSeen": 18
+      "sinceLastSeen": 19
     },
     "3397": {
       "maker_id": 22,
@@ -4081,7 +4065,7 @@
       "price_jp": 1000000000,
       "isOld": true,
       "lastSeen": "2026/11/23",
-      "sinceLastSeen": 16
+      "sinceLastSeen": 17
     },
     "3487": {
       "maker_id": 13,
@@ -4105,7 +4089,7 @@
       "price_jp": 31800000,
       "isOld": true,
       "lastSeen": "2026/11/24",
-      "sinceLastSeen": 15
+      "sinceLastSeen": 16
     },
     "1932": {
       "maker_id": 125,
@@ -4121,7 +4105,7 @@
       "price_jp": 100000000,
       "isOld": true,
       "lastSeen": "2026/11/24",
-      "sinceLastSeen": 15
+      "sinceLastSeen": 16
     },
     "781": {
       "maker_id": 43,
@@ -4137,7 +4121,7 @@
       "price_jp": 20000000,
       "isOld": true,
       "lastSeen": "2026/11/26",
-      "sinceLastSeen": 13
+      "sinceLastSeen": 14
     },
     "3415": {
       "maker_id": 3,
@@ -4153,7 +4137,7 @@
       "price_jp": 2000000000,
       "isOld": true,
       "lastSeen": "2026/11/26",
-      "sinceLastSeen": 13
+      "sinceLastSeen": 14
     },
     "1067": {
       "maker_id": 17,
@@ -4169,7 +4153,7 @@
       "price_jp": 300000000,
       "isOld": true,
       "lastSeen": "2026/11/27",
-      "sinceLastSeen": 12
+      "sinceLastSeen": 13
     },
     "998": {
       "maker_id": 22,
@@ -4185,7 +4169,7 @@
       "price_jp": 350000000,
       "isOld": true,
       "lastSeen": "2026/11/29",
-      "sinceLastSeen": 10
+      "sinceLastSeen": 11
     },
     "3591": {
       "maker_id": 34,
@@ -4201,7 +4185,7 @@
       "price_jp": 200000000,
       "isOld": true,
       "lastSeen": "2026/11/29",
-      "sinceLastSeen": 10
+      "sinceLastSeen": 11
     },
     "3464": {
       "maker_id": 7,
@@ -4225,7 +4209,7 @@
       "price_jp": 11400000,
       "isOld": true,
       "lastSeen": "2026/11/29",
-      "sinceLastSeen": 10
+      "sinceLastSeen": 11
     },
     "216": {
       "maker_id": 6,
@@ -4241,7 +4225,7 @@
       "price_jp": 2000000000,
       "isOld": true,
       "lastSeen": "2026/11/30",
-      "sinceLastSeen": 9
+      "sinceLastSeen": 10
     },
     "2010": {
       "maker_id": 110,
@@ -4257,7 +4241,7 @@
       "price_jp": 2000000000,
       "isOld": true,
       "lastSeen": "2026/11/30",
-      "sinceLastSeen": 9
+      "sinceLastSeen": 10
     },
     "808": {
       "maker_id": 39,
@@ -4281,7 +4265,7 @@
       "price_jp": 170000000,
       "isOld": true,
       "lastSeen": "2026/12/01",
-      "sinceLastSeen": 8
+      "sinceLastSeen": 9
     },
     "1553": {
       "maker_id": 17,
@@ -4297,7 +4281,7 @@
       "price_jp": 1200000000,
       "isOld": true,
       "lastSeen": "2026/12/01",
-      "sinceLastSeen": 8
+      "sinceLastSeen": 9
     },
     "3388": {
       "maker_id": 153,
@@ -4313,7 +4297,7 @@
       "price_jp": 70000000,
       "isOld": true,
       "lastSeen": "2026/12/03",
-      "sinceLastSeen": 6
+      "sinceLastSeen": 7
     },
     "604": {
       "maker_id": 43,
@@ -4329,7 +4313,7 @@
       "price_jp": 100000000,
       "isOld": true,
       "lastSeen": "2026/12/03",
-      "sinceLastSeen": 6
+      "sinceLastSeen": 7
     },
     "1543": {
       "maker_id": 11,
@@ -4360,7 +4344,7 @@
       "price_jp": 16800000,
       "isOld": true,
       "lastSeen": "2026/12/05",
-      "sinceLastSeen": 4
+      "sinceLastSeen": 5
     },
     "3365": {
       "maker_id": 136,
@@ -4384,7 +4368,7 @@
       "price_jp": 140000000,
       "isOld": true,
       "lastSeen": "2026/12/06",
-      "sinceLastSeen": 3
+      "sinceLastSeen": 4
     },
     "1409": {
       "maker_id": 110,
@@ -4408,7 +4392,7 @@
       "price_jp": 425000000,
       "isOld": true,
       "lastSeen": "2026/12/06",
-      "sinceLastSeen": 3
+      "sinceLastSeen": 4
     },
     "3550": {
       "maker_id": 38,
@@ -4424,7 +4408,39 @@
       "price_jp": 65000000,
       "isOld": true,
       "lastSeen": "2026/12/08",
+      "sinceLastSeen": 2
+    },
+    "3462": {
+      "maker_id": 52,
+      "maker_name": "Pontiac",
+      "car_id": 3462,
+      "car_name": "GTO 'The Judge' '69",
+      "car_group": "N",
+      "country_id": 3,
+      "country_name": "United States",
+      "country_code": "us",
+      "engine_swaps": [],
+      "price": 190000,
+      "price_jp": 19000000,
+      "isOld": true,
+      "lastSeen": "2026/12/09",
       "sinceLastSeen": 1
+    },
+    "3441": {
+      "maker_id": 22,
+      "maker_name": "Mercedes-Benz",
+      "car_id": 3441,
+      "car_name": "300 SL (W194) '52",
+      "car_group": "X",
+      "country_id": 5,
+      "country_name": "Germany",
+      "country_code": "de",
+      "engine_swaps": [],
+      "price": 20000000,
+      "price_jp": 2000000000,
+      "isOld": true,
+      "lastSeen": "2026/12/10",
+      "sinceLastSeen": 0
     },
     "3440": {
       "maker_id": 136,
@@ -4439,7 +4455,7 @@
       "price": 1200000,
       "price_jp": 120000000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "2059": {
@@ -4455,7 +4471,7 @@
       "price": 7000000,
       "price_jp": 700000000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "3509": {
@@ -4479,7 +4495,7 @@
       "price": 740000,
       "price_jp": 74000000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "3400": {
@@ -4495,7 +4511,7 @@
       "price": 18000000,
       "price_jp": 1800000000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "3584": {
@@ -4519,7 +4535,7 @@
       "price": 53400,
       "price_jp": 5340000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "954": {
@@ -4535,7 +4551,7 @@
       "price": 2000000,
       "price_jp": 200000000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "1565": {
@@ -4551,7 +4567,7 @@
       "price": 6750000,
       "price_jp": 675000000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "3556": {
@@ -4567,7 +4583,7 @@
       "price": 46000,
       "price_jp": 4600000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "1986": {
@@ -4591,7 +4607,7 @@
       "price": 32500,
       "price_jp": 3250000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     },
     "1582": {
@@ -4607,23 +4623,7 @@
       "price": 4400000,
       "price_jp": 440000000,
       "isOld": true,
-      "lastSeen": "2026/12/09",
-      "sinceLastSeen": 0
-    },
-    "3462": {
-      "maker_id": 52,
-      "maker_name": "Pontiac",
-      "car_id": 3462,
-      "car_name": "GTO 'The Judge' '69",
-      "car_group": "N",
-      "country_id": 3,
-      "country_name": "United States",
-      "country_code": "us",
-      "engine_swaps": [],
-      "price": 190000,
-      "price_jp": 19000000,
-      "isOld": true,
-      "lastSeen": "2026/12/09",
+      "lastSeen": "2026/12/10",
       "sinceLastSeen": 0
     }
   }
